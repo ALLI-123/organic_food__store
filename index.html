@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>GreenHarvest — Organic goodness, daily</title>
+  <meta name="description" content="GreenHarvest: farm-fresh organic produce delivered. Shop fruits, vegetables, and pantry essentials." />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header>
+    <div class="container nav">
+      <div class="logo">
+        <img src="https://images.unsplash.com/photo-1506806732259-39c2d0268443?q=80&w=600&auto=format&fit=crop" alt="GreenHarvest logo" />
+        <span>GreenHarvest</span>
+      </div>
+      <nav class="nav-links" aria-label="Main navigation">
+        <a href="index.html" aria-current="page">Home</a>
+        <a href="shop.html">Shop</a>
+        <a href="about.html">About</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+      <div class="nav-actions">
+        <button class="menu-toggle" aria-label="Toggle menu">
+          <span class="bar"></span><span class="bar"></span><span class="bar"></span>
+        </button>
+        <a class="btn btn-primary" href="shop.html">Shop now</a>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="hero">
+      <div>
+        <span class="badge">100% Organic • Farm Fresh</span>
+        <h1>Organic goodness, delivered daily</h1>
+        <p>Fresh fruits, leafy greens, and pantry essentials sourced sustainably from local farms.</p>
+        <div style="margin-top:16px;">
+          <a class="btn btn-primary" href="shop.html">Browse products</a>
+          <a class="btn" href="about.html">Our sourcing</a>
+        </div>
+      </div>
+      <div>
+        <img src="https://images.unsplash.com/photo-1447170115972-ff810d4b92c8?q=80&w=1600&auto=format&fit=crop" alt="Organic vegetables basket" />
+      </div>
+    </section>
+
+    <section class="section">
+      <h2>Featured picks</h2>
+      <p class="lead">Seasonal produce at peak freshness.</p>
+      <div class="grid-3">
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1512621776951-a57141f2eefd?q=80&w=1000&auto=format&fit=crop" alt="Organic spinach" />
+          <div class="card-body">
+            <h3>Organic Spinach</h3>
+            <p>Rich in iron, perfect for salads and smoothies.</p>
+            <p class="price">₦1,200</p>
+            <button class="btn btn-primary add-to-cart" data-id="spinach" data-name="Organic Spinach" data-price="1200">Add to cart</button>
+          </div>
+        </article>
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1567306226416-28f0efdc88ce?q=80&w=1000&auto=format&fit=crop" alt="Farm tomatoes" />
+          <div class="card-body">
+            <h3>Farm Tomatoes</h3>
+            <p>Juicy and flavorful, perfect for stews.</p>
+            <p class="price">₦900</p>
+            <button class="btn btn-primary add-to-cart" data-id="tomatoes" data-name="Farm Tomatoes" data-price="900">Add to cart</button>
+          </div>
+        </article>
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1567306226416-5ec8c1e4b36b?q=80&w=1000&auto=format&fit=crop" alt="Green apples" />
+          <div class="card-body">
+            <h3>Green Apples</h3>
+            <p>Crisp and tangy. Great snack option.</p>
+            <p class="price">₦1,500</p>
+            <button class="btn btn-primary add-to-cart" data-id="apples" data-name="Green Apples" data-price="1500">Add to cart</button>
+          </div>
+        </article>
+      </div>
+      <div style="margin-top:16px;">
+        <a class="btn" href="shop.html">See all products</a>
+      </div>
+    </section>
+
+    <section class="section">
+      <h2>Subscribe for weekly harvest</h2>
+      <p class="lead">Fresh picks, recipes, and promos — straight to your inbox.</p>
+      <form id="newsletter-form" class="grid-3" aria-label="Newsletter signup">
+        <input class="form-control" type="email" placeholder="Enter your email" required aria-label="Email" />
+        <button class="btn btn-primary" type="submit">Subscribe</button>
+      </form>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <h3>GreenHarvest</h3>
+        <p>Eat well, live well.</p>
+      </div>
+      <div>
+        <h4>Pages</h4>
+        <p><a href="shop.html">Shop</a> • <a href="about.html">About</a> • <a href="contact.html">Contact</a></p>
+      </div>
+      <div>
+        <h4>Follow</h4>
+        <div class="footer-social">
+          <a href="#" aria-label="Instagram">Instagram</a>
+          <a href="#" aria-label="Facebook">Facebook</a>
+          <a href="#" aria-label="TikTok">TikTok</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

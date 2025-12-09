@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Shop — GreenHarvest</title>
+  <meta name="description" content="Shop organic fruits, vegetables, and pantry items from GreenHarvest." />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header>
+    <div class="container nav">
+      <div class="logo">
+        <img src="https://images.unsplash.com/photo-1506806732259-39c2d0268443?q=80&w=600&auto=format&fit=crop" alt="GreenHarvest logo" />
+        <span>GreenHarvest</span>
+      </div>
+      <nav class="nav-links" aria-label="Main navigation">
+        <a href="index.html">Home</a>
+        <a href="shop.html" aria-current="page">Shop</a>
+        <a href="about.html">About</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+      <div class="nav-actions">
+        <button class="menu-toggle" aria-label="Toggle menu">
+          <span class="bar"></span><span class="bar"></span><span class="bar"></span>
+        </button>
+        <a class="btn btn-primary" href="#cart">View cart</a>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="section">
+      <h2>Shop organic</h2>
+      <p class="lead">Filter by category and add items to your cart.</p>
+
+      <div class="filters" role="toolbar" aria-label="Shop filters">
+        <button class="btn btn-primary" data-filter="all">All</button>
+        <button class="btn" data-filter="fruits">Fruits</button>
+        <button class="btn" data-filter="vegetables">Vegetables</button>
+        <button class="btn" data-filter="pantry">Pantry</button>
+      </div>
+
+      <div class="grid-3" aria-live="polite">
+        <!-- Fruits -->
+        <article class="card" data-category="fruits">
+          <img src="https://images.unsplash.com/photo-1567306226416-5ec8c1e4b36b?q=80&w=1000&auto=format&fit=crop" alt="Green apples" />
+          <div class="card-body">
+            <h3>Green Apples</h3>
+            <p class="price">₦1,500</p>
+            <button class="btn btn-primary add-to-cart" data-id="apples" data-name="Green Apples" data-price="1500">Add to cart</button>
+          </div>
+        </article>
+
+        <article class="card" data-category="fruits">
+          <img src="https://images.unsplash.com/photo-1571772805064-207c8435efed?q=80&w=1000&auto=format&fit=crop" alt="Bananas" />
+          <div class="card-body">
+            <h3>Bananas</h3>
+            <p class="price">₦800</p>
+            <button class="btn btn-primary add-to-cart" data-id="bananas" data-name="Bananas" data-price="800">Add to cart</button>
+          </div>
+        </article>
+
+        <!-- Vegetables -->
+        <article class="card" data-category="vegetables">
+          <img src="https://images.unsplash.com/photo-1512621776951-a57141f2eefd?q=80&w=1000&auto=format&fit=crop" alt="Spinach" />
+          <div class="card-body">
+            <h3>Organic Spinach</h3>
+            <p class="price">₦1,200</p>
+            <button class="btn btn-primary add-to-cart" data-id="spinach" data-name="Organic Spinach" data-price="1200">Add to cart</button>
+          </div>
+        </article>
+
+        <article class="card" data-category="vegetables">
+          <img src="https://images.unsplash.com/photo-1567306226416-28f0efdc88ce?q=80&w=1000&auto=format&fit=crop" alt="Tomatoes" />
+          <div class="card-body">
+            <h3>Farm Tomatoes</h3>
+            <p class="price">₦900</p>
+            <button class="btn btn-primary add-to-cart" data-id="tomatoes" data-name="Farm Tomatoes" data-price="900">Add to cart</button>
+          </div>
+        </article>
+
+        <!-- Pantry -->
+        <article class="card" data-category="pantry">
+          <img src="https://images.unsplash.com/photo-1505577058444-a3dab90d4251?q=80&w=1000&auto=format&fit=crop" alt="Raw honey" />
+          <div class="card-body">
+            <h3>Raw Honey</h3>
+            <p class="price">₦3,800</p>
+            <button class="btn btn-primary add-to-cart" data-id="honey" data-name="Raw Honey" data-price="3800">Add to cart</button>
+          </div>
+        </article>
+
+        <article class="card" data-category="pantry">
+          <img src="https://images.unsplash.com/photo-1505577058444-a3dab90d4251?q=80&w=1000&auto=format&fit=crop" alt="Granola" />
+          <div class="card-body">
+            <h3>Granola</h3>
+            <p class="price">₦2,600</p>
+            <button class="btn btn-primary add-to-cart" data-id="granola" data-name="Granola" data-price="2600">Add to cart</button>
+          </div>
+        </article>
+      </div>
+
+      <div id="cart" class="cart-box">
+        <h3>Your cart</h3>
+        <ul class="cart-list"></ul>
+        <p class="cart-total"><strong>Total:</strong> ₦<span id="cart-total">0</span></p>
+        <a class="btn btn-primary" href="https://wa.me/2348012345678?text=Hello%20GreenHarvest%2C%20I%20want%20to%20place%20an%20order" target="_blank" rel="noopener">Checkout via WhatsApp</a>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <h3>GreenHarvest</h3>
+        <p>Eat well, live well.</p>
+      </div>
+      <div>
+        <h4>Pages</h4>
+        <p><a href="shop.html">Shop</a> • <a href="about.html">About</a> • <a href="contact.html">Contact</a></p>
+      </div>
+      <div>
+        <h4>Follow</h4>
+        <div class="footer-social">
+          <a href="#" aria-label="Instagram">Instagram</a>
+          <a href="#" aria-label="Facebook">Facebook</a>
+          <a href="#" aria-label="TikTok">TikTok</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
